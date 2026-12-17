@@ -9,13 +9,15 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;display:flex;flex-direction:column;background:#17110B}
-.cintilla{background:#17110B;color:#fff;text-align:center;font-size:.8rem;padding:.5rem 1rem .6rem;letter-spacing:.02em;border-bottom:2px solid #D9A441}
-.cintilla b{color:#D9A441}
+/* SELECTOR DE GRADOS: primer elemento de la página, pegado hasta arriba y
+   siempre visible (la cintilla no se desplaza: el scroll vive en el visor). */
+.cintilla{background:#17110B;color:#fff;text-align:center;font-size:.8rem;padding:.5rem 1rem .6rem;letter-spacing:.02em;border-bottom:2px solid #E9A13B}
+.cintilla b{color:#E9A13B}
 .selector-diseno{display:flex;justify-content:center;gap:.35rem;flex-wrap:wrap;margin-top:.5rem}
 .selector-diseno button{appearance:none;border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.10);color:#fff;font:inherit;font-weight:700;font-size:.92rem;line-height:1.2;padding:.5rem 1.05rem;border-radius:999px;cursor:pointer}
 .selector-diseno button small{display:block;font-size:.72rem;font-weight:600;opacity:.85;letter-spacing:.03em}
 .selector-diseno button:hover{background:rgba(255,255,255,.22)}
-.selector-diseno button.activo{background:#D9A441;color:#241A08;border-color:#D9A441}
+.selector-diseno button.activo{background:#E9A13B;color:#241A08;border-color:#E9A13B}
 .ayuda{display:block;margin-top:.45rem;font-size:.74rem;opacity:.75}
 #visor{flex:1;width:100%;border:0;background:#fff}
 </style>
@@ -30,7 +32,7 @@ body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;display:flex;flex
   <span class="ayuda">Toca un diseño para ver cómo se vería la página de Taquería San José en ese paquete.</span>
 </div>
 <iframe id="visor" src="superior.html" title="Muestra de página web de Taquería San José"></iframe>
-<noscript><p style="color:#fff;text-align:center;padding:1rem">Activa JavaScript para cambiar de diseño, o abre directo: <a style="color:#D9A441" href="esencial.html">Esencial</a> · <a style="color:#D9A441" href="superior.html">Superior</a> · <a style="color:#D9A441" href="ultra.html">Ultra</a></p></noscript>
+<noscript><p style="color:#fff;text-align:center;padding:1rem">Activa JavaScript para cambiar de diseño, o abre directo: <a style="color:#E9A13B" href="esencial.html">Esencial</a> · <a style="color:#E9A13B" href="superior.html">Superior</a> · <a style="color:#E9A13B" href="ultra.html">Ultra</a></p></noscript>
 <script>
 var visor = document.getElementById('visor');
 var botones = document.querySelectorAll('.selector-diseno button');
